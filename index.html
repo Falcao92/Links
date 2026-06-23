@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Falko Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #0f172a, #020617);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    h1 {
+      margin-top: 50px;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+
+    .grid {
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      width: 90%;
+      max-width: 1000px;
+      padding-bottom: 50px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      text-decoration: none;
+      color: white;
+      backdrop-filter: blur(12px);
+      transition: all 0.3s ease;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      background: rgba(255, 255, 255, 0.1);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+      border-color: rgba(0, 200, 255, 0.4);
+    }
+
+    .icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .title {
+      font-size: 1.4rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .desc {
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    footer {
+      margin: auto 0 20px;
+      font-size: 0.8rem;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🚀 Falko Web Hub</h1>
+
+  <div class="grid">
+
+    <a class="card" href="https://falcao92.github.io/Sportwoche" target="_blank">
+      <div class="icon">🏆</div>
+      <div class="title">Bosseln</div>
+      <div class="desc">Sportwoche Anwendung</div>
+    </a>
+
+    <a class="card" href="https://falcao92.github.io/darts-app" target="_blank">
+      <div class="icon">🎯</div>
+      <div class="title">Darts</div>
+      <div class="desc">Darts Score App</div>
+    </a>
+
+    <a class="card" href="https://falcao92.github.io/kasse" target="_blank">
+      <div class="icon">💳</div>
+      <div class="title">Kassensystem</div>
+      <div class="desc">Verwaltungssystem</div>
+    </a>
+
+    <a class="card" href="https://falcao92.github.io/kasse/check.html" target="_blank">
+      <div class="icon">🔍</div>
+      <div class="title">Guthaben prüfen</div>
+      <div class="desc">Kontostand abfragen</div>
+    </a>
+
+  </div>
+
+  <footer>
+    © 2026 Falko Jäger
+  </footer>
+
+</body>
+</html>
